@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<metadata>
+    <name>CapNoWavy不再致幻</name>
+    <directory>capnowavy</directory>
+    <id>3526402296</id>
+    <description>The buffs/debuffs granted by Wavy Cap and TMTrainer are modified to [h3]only take effect in the current room[/h3]. Upon entering a new room, all effect stacks will be cleared (if dizziness stacks are excessive, a waiting period is still required for the screen to return to normal; players can simply return to the title screen and continue the game).
+
+迷幻蘑菇 和 错误技 给予的增/减益效果改为[h3]仅当前房间生效[/h3]，进入新房间后清空效果层数(如果眩晕层数过多，依然需要等待一段时间，画面才能恢复正常；此时小退游戏即可)。</description>
+    <version>1.1</version>
+    <visibility>Public</visibility>
+    <tag id="Lua"/>
+    <tag id="Active Items"/>
+    <tag id="Tweaks"/>
+</metadata>
